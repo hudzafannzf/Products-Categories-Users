@@ -1,0 +1,20 @@
+{
+  "name": "node_d",
+  "version": "1.0.0",
+  "description": "STEP 1:\r  - \r Requirement:\r     - Express (unt frameowk): npm install express\r     -mysqlv (koneksi database) : npm install mysql2\r     -nodemon (mereload otomatis): npm install nodemon\r     - DOTENV (konfigurasi): npm install dotenv",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module", 
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mysql2": "^3.16.0",
+    "nodemon": "^3.1.11"
+  }
+}
